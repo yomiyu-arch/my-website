@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enat Kitchen - Contact</title>
+</head>
+<body>
+    <header>
+        <h1>Enat Kitchen</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="reserve">
+            <h2>Reserve a Table</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="guests">Number of guests:</label><br>
+                    <select id="guests" name="guests">
+                        <option value="1-2">1 - 2</option>
+                        <option value="3-5">3 - 5</option>
+                        <option value="6+">6 or more</option>
+                    </select>
+                </p>
+                <p>Seating:<br>
+                    <input type="radio" id="inside" name="seating" value="inside" checked>
+                    <label for="inside">Inside</label>
+                    <input type="radio" id="garden" name="seating" value="garden">
+                    <label for="garden">Garden</label>
+                </p>
+                <p>
+                    <input type="checkbox" id="fasting" name="fasting">
+                    <label for="fasting">We need fasting food</label>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </p>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <section id="find-us">
+            <h2>Find Us</h2>
+            <p>Bole Road, Addis Ababa, Ethiopia</p>
+            <p>Phone: +251 900 000 000</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Enat Kitchen. Bole, Addis Ababa.</p>
+    </footer>
+</body>
+</html>
